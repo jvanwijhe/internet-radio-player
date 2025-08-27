@@ -1,0 +1,16 @@
+Horizontal {
+    align: center middle;
+    height: auto;
+}
+
+Screen {
+    align: center middle;
+}
+
+RadioSet {
+    width: 50%;
+}
+
+Input {
+    width: 50%
+}
